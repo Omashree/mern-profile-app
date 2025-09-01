@@ -4,11 +4,19 @@ This is a full-stack web application built using the **MERN (MongoDB, Express.js
 
 -----
 
-## 🌐 Resume Link
+## 🌐 Live Demo
 
 You can check out the live version of the application here:
 
+👉 [Live Demo of MERN Profile App](https://mern-profile-app.netlify.app)
+
+-----
+
+## 📝 Resume Link
+
 👉 [Resume Link](https://drive.google.com/file/d/1QTvz5G5G7vfnLR6CJ-ophG92EQTNc251)
+
+-----
 
 ## ✨ Features  
 
@@ -33,7 +41,7 @@ You can check out the live version of the application here:
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/Omashree/mern-profile-app.git>
+    git clone https://github.com/Omashree/mern-profile-app.git
     cd mern-profile-app
     ```
 
